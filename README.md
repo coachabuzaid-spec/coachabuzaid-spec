@@ -21,6 +21,8 @@ Fitness coach and founder building evidence-informed coaching technology, AI-ass
 | [Chromatic Engine](https://github.com/coachabuzaid-spec/abuzaid-chromatic-engine) | Color and contrast calculations |
 | [Adaptive Motion](https://github.com/coachabuzaid-spec/abuzaid-adaptive-motion) | Logical gesture and motion preference helpers |
 
+| [MailCraft](https://github.com/coachabuzaid-spec/abuzaid-mailcraft) | Escaped HTML and plain-text email templates with RTL support |
+
 ## Research and collaboration
 
 Read the [initial evidence map](https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/blob/main/docs/evidence-map.md) and join the [AITS discussion](https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/discussions).
