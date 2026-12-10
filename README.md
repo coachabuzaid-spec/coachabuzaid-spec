@@ -62,5 +62,5 @@ Read the [initial evidence map](https://github.com/coachabuzaid-spec/abuzaid-int
 
 Contributions are welcome: reproducible bug reports, accessible examples, tests, and evidence review. Use synthetic examples only; never submit client or private health data.
 
-The original JavaScript libraries have scoped v1.0.0 releases; newer improvements remain beta. The Python libraries have v0.x releases and beta updates. The commercial products are private evaluation previews. All are built with AI-assisted engineering. They are not clinically validated coaching systems or production-certified software. Open-source licenses apply as documented in each repository. The commercial coaching platform remains separate.
+The original JavaScript libraries have scoped v1.0.0 releases; newer improvements remain beta. The Python libraries have v0.x releases and beta updates. The commercial products are private; scoped Orchestrator quotation requests are open and five other products remain evaluation previews. All are built with AI-assisted engineering. They are not clinically validated coaching systems or production-certified software. Open-source licenses apply as documented in each repository. The commercial coaching platform remains separate.
 

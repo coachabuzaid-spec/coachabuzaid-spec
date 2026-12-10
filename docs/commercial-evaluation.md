@@ -1,6 +1,6 @@
 # HEX4D415A commercial evaluation
 
-The public portfolio demonstrates six private products. The implementations are not available for public download or purchase today.
+The public portfolio presents six private products. Email inquiries are open for all six. Local AI Orchestrator is the first scoped commercial quotation candidate; the other five remain evaluation products pending product-specific qualification. Proprietary implementations are not publicly downloadable.
 
 | Product | Demonstrated scope | Planned price |
 | --- | --- | --- |
@@ -18,12 +18,15 @@ The five one-time planned prices refer to one workstation and a specified major 
 **[Email HEX4D415A Licensing](mailto:hex4d415a@gmail.com?subject=HEX4D415A%20Licensing%20Inquiry)** - hex4d415a@gmail.com. Email is the primary contact route for evaluation, collaboration, quotations and licensing. Include intended use, operating system, required workflow, and expected output. Do not submit confidential material or payment through public GitHub issues.
 
 Commercial availability requires product-specific compatibility, dependency and licensing review, secure delivery, support terms and verified payment handling. No purchase, production certification or performance guarantee is represented by this page.
-## Direct licensing process (proposed, subject to eligibility)
+## Direct licensing process (email-first)
 
 1. Request an evaluation by email at hex4d415a@gmail.com. Specify the product, organization, operating system and intended use.
 2. We confirm product readiness, supported scope and commercial eligibility before making an offer.
 3. Eligible buyers receive a written quotation, licensing terms, delivery scope and payment instructions privately.
-4. A bank transfer may be arranged after approval of the receiving account and applicable currency and fees. No public bank details, payment collection, checkout or deposits for unqualified products.
+4. The owner arranges bank transfer privately by email after terms are accepted. No public bank details, payment collection, checkout or deposits for unqualified products.
 5. Confirm actual settlement and the signed terms before delivering an approved version with its integrity manifest.
 
-Email is the primary channel for all quotations, terms, private bank-transfer arrangements and approved delivery. There is no online checkout. No financial or personal details should be posted in public issues. This describes a proposed sales process, not an active payment service or a binding offer.
+Email is the primary channel for all quotations, terms, private bank-transfer arrangements and approved delivery. There is no online checkout. No financial or personal details should be posted in public issues. This is a direct inquiry and quotation process, not an online payment service or a binding offer.
+
+## Delivery preparation
+Six version-pinned internal packages were built, extracted and tested: 114 tests passed and 96 source files matched the original committed bytes. Product-specific schedules and standard license terms are staged privately. Orchestrator has a separately tested portable delivery bundle. Actual delivery requires a named buyer, agreed scope and terms, and owner-confirmed settlement. This does not represent an independent legal or security certification, actual sales, or a full commercial approval of the five evaluation products.
