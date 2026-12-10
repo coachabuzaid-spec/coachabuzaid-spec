@@ -51,6 +51,11 @@ The following pages demonstrate private evaluation products. Proprietary impleme
 
 For evaluation scope, limitations and planned commercial terms, see the individual product pages. For collaboration or licensing inquiries, use the official website contact routes. No payment or download of the private products is available through this profile.
 
+## Start here
+
+- [Developer quickstart and practical use cases](docs/developer-guide.md)
+- [Commercial evaluation and planned pricing](docs/commercial-evaluation.md)
+
 ## Research and collaboration
 
 Read the [initial evidence map](https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/blob/main/docs/evidence-map.md) and join the [AITS discussion](https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/discussions).
