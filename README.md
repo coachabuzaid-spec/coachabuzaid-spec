@@ -51,6 +51,10 @@ The following pages demonstrate private evaluation products. Proprietary impleme
 
 For evaluation scope, limitations and planned commercial terms, see the individual product pages. For commercial evaluation and licensing inquiries, [email HEX4D415A](mailto:hex4d415a@gmail.com?subject=HEX4D415A%20Licensing%20Inquiry). No payment or download of the private products is available through this profile.
 
+## Licensing and professional services
+
+The 17 open-source libraries retain Apache-2.0 rights, including commercial use under the license. Paid integration, customization and support are optional. Private product licenses cover only separately agreed proprietary functionality. [Licensing and services](docs/licensing-and-services.md).
+
 ## Start here
 
 - [Developer quickstart and practical use cases](docs/developer-guide.md)
@@ -62,5 +66,5 @@ Read the [initial evidence map](https://github.com/coachabuzaid-spec/abuzaid-int
 
 Contributions are welcome: reproducible bug reports, accessible examples, tests, and evidence review. Use synthetic examples only; never submit client or private health data.
 
-The original JavaScript libraries have scoped v1.0.0 releases; newer improvements remain beta. The Python libraries have v0.x releases and beta updates. The commercial products are private; scoped Orchestrator quotation requests are open and five other products remain evaluation previews. All are built with AI-assisted engineering. They are not clinically validated coaching systems or production-certified software. Open-source licenses apply as documented in each repository. The commercial coaching platform remains separate.
+The JavaScript libraries have scoped stable releases; FuelKit and Chromatic Engine have stable v1.1.0 releases, and the other newer improvements remain beta. The Python libraries have v0.x releases and beta updates. The commercial products are private; scoped Orchestrator quotation requests are open and five other products remain evaluation previews. All are built with AI-assisted engineering. They are not clinically validated coaching systems or production-certified software. Open-source licenses apply as documented in each repository. The commercial coaching platform remains separate.
 

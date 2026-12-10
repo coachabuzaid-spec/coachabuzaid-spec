@@ -13,6 +13,10 @@ The public portfolio presents six private products. Email inquiries are open for
 
 The five one-time planned prices refer to one workstation and a specified major version. Publisher pricing is per workspace per month. These are indicative planned prices, not a binding quotation or checkout offer.
 
+## Open-source rights and optional paid services
+
+All 17 public libraries remain Apache-2.0. No payment is required for existing open-source rights. Optional integration, customization, implementation, training and maintenance are quoted by scope. The product prices above are indicative for separately licensed proprietary functionality, not the bundled Apache-licensed modules. [Full licensing and services guide](licensing-and-services.md).
+
 ## Evaluation and collaboration
 
 **[Email HEX4D415A Licensing](mailto:hex4d415a@gmail.com?subject=HEX4D415A%20Licensing%20Inquiry)** - hex4d415a@gmail.com. Email is the primary contact route for evaluation, collaboration, quotations and licensing. Include intended use, operating system, required workflow, and expected output. Do not submit confidential material or payment through public GitHub issues.
