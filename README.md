@@ -49,7 +49,7 @@ The following pages demonstrate private evaluation products. Proprietary impleme
 | [AI Book Factory](https://github.com/coachabuzaid-spec/hex4d415a-ai-book-factory) | Structured PDF evaluation proof |
 | [Content Publisher](https://github.com/coachabuzaid-spec/hex4d415a-autonomous-content-publisher) | Local simulated scheduling and receipt integrity |
 
-For evaluation scope, limitations and planned commercial terms, see the individual product pages. For collaboration or licensing inquiries, use the official website contact routes. No payment or download of the private products is available through this profile.
+For evaluation scope, limitations and planned commercial terms, see the individual product pages. For commercial evaluation and licensing inquiries, [email HEX4D415A](mailto:hex4d415a@gmail.com?subject=HEX4D415A%20Licensing%20Inquiry). No payment or download of the private products is available through this profile.
 
 ## Start here
 

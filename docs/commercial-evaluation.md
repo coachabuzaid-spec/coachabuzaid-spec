@@ -15,15 +15,15 @@ The five one-time planned prices refer to one workstation and a specified major 
 
 ## Evaluation and collaboration
 
-Use the official [Coach Abuzaid website](https://coachabuzaid.uk) contact routes to inquire about an evaluation or collaboration. Include intended use, operating system, required workflow, and expected output. Do not submit confidential material or payment through public GitHub issues.
+**[Email HEX4D415A Licensing](mailto:hex4d415a@gmail.com?subject=HEX4D415A%20Licensing%20Inquiry)** - hex4d415a@gmail.com. Email is the primary contact route for evaluation, collaboration, quotations and licensing. Include intended use, operating system, required workflow, and expected output. Do not submit confidential material or payment through public GitHub issues.
 
 Commercial availability requires product-specific compatibility, dependency and licensing review, secure delivery, support terms and verified payment handling. No purchase, production certification or performance guarantee is represented by this page.
 ## Direct licensing process (proposed, subject to eligibility)
 
-1. Request an evaluation through the official website contact routes. Specify the product, organization, operating system and intended use.
+1. Request an evaluation by email at hex4d415a@gmail.com. Specify the product, organization, operating system and intended use.
 2. We confirm product readiness, supported scope and commercial eligibility before making an offer.
 3. Eligible buyers receive a written quotation, licensing terms, delivery scope and payment instructions privately.
 4. A bank transfer may be arranged after approval of the receiving account and applicable currency and fees. No public bank details, payment collection, checkout or deposits for unqualified products.
 5. Confirm actual settlement and the signed terms before delivering an approved version with its integrity manifest.
 
-Email is the preferred record for quotations, terms and delivery; messaging may be used for follow-up through official contact channels. No financial or personal details should be posted in public issues. This describes a proposed sales process, not an active payment service or a binding offer.
+Email is the primary channel for all quotations, terms, private bank-transfer arrangements and approved delivery. There is no online checkout. No financial or personal details should be posted in public issues. This describes a proposed sales process, not an active payment service or a binding offer.
