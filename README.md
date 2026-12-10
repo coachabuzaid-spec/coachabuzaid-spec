@@ -23,11 +23,39 @@ Fitness coach and founder building evidence-informed coaching technology, AI-ass
 
 | [MailCraft](https://github.com/coachabuzaid-spec/abuzaid-mailcraft) | Escaped HTML and plain-text email templates with RTL support |
 
+## HEX4D415A | Local AI engineering
+
+Six open-source components for offline production and quality assurance. Each repository has its own documentation, version history and qualification evidence.
+
+| Library | Function |
+| --- | --- |
+| [Lease Queue](https://github.com/coachabuzaid-spec/hex4d415a-lease-queue) | Durable local task claims and lease renewal |
+| [Storyboard Guard](https://github.com/coachabuzaid-spec/hex4d415a-storyboard-guard) | Scene timeline and declared layout checks |
+| [Arabic Transcript QA](https://github.com/coachabuzaid-spec/hex4d415a-arabic-transcript-qa) | Transcript and critical-term comparison |
+| [Motion Math](https://github.com/coachabuzaid-spec/hex4d415a-motion-math) | Interpolation and animation mathematics |
+| [Book Release Guard](https://github.com/coachabuzaid-spec/hex4d415a-book-release-guard) | Ordered page and review metadata checks |
+| [Media Delivery Guard](https://github.com/coachabuzaid-spec/hex4d415a-media-delivery-guard) | Delivery naming and digest-based planning |
+
+## Commercial product previews
+
+The following pages demonstrate private evaluation products. Proprietary implementations are not published; these are not checkout offers or production-certified products.
+
+| Product | What has been demonstrated |
+| --- | --- |
+| [Local AI Orchestrator](https://github.com/coachabuzaid-spec/hex4d415a-local-ai-orchestrator) | Portable task and file-integrity QA |
+| [Local AI Media Engine](https://github.com/coachabuzaid-spec/hex4d415a-local-ai-media-engine) | Multi-scene procedural motion and audio rendering |
+| [Arabic Voice Engine](https://github.com/coachabuzaid-spec/hex4d415a-arabic-voice-engine) | Audio measurements and transcript comparison, not speech synthesis |
+| [Visual Quality Inspector](https://github.com/coachabuzaid-spec/hex4d415a-visual-quality-inspector) | Heuristic video-frame screening |
+| [AI Book Factory](https://github.com/coachabuzaid-spec/hex4d415a-ai-book-factory) | Structured PDF evaluation proof |
+| [Content Publisher](https://github.com/coachabuzaid-spec/hex4d415a-autonomous-content-publisher) | Local simulated scheduling and receipt integrity |
+
+For evaluation scope, limitations and planned commercial terms, see the individual product pages. For collaboration or licensing inquiries, use the official website contact routes. No payment or download of the private products is available through this profile.
+
 ## Research and collaboration
 
 Read the [initial evidence map](https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/blob/main/docs/evidence-map.md) and join the [AITS discussion](https://github.com/coachabuzaid-spec/abuzaid-intelligent-training-system/discussions).
 
 Contributions are welcome: reproducible bug reports, accessible examples, tests, and evidence review. Use synthetic examples only; never submit client or private health data.
 
-Projects are experimental alpha releases, built with AI-assisted engineering. They are not clinically validated coaching systems or production-certified software. Open-source licenses apply as documented in each repository. The commercial coaching platform remains separate.
+The original JavaScript libraries have scoped v1.0.0 releases; newer improvements remain beta. The Python libraries have v0.x releases and beta updates. The commercial products are private evaluation previews. All are built with AI-assisted engineering. They are not clinically validated coaching systems or production-certified software. Open-source licenses apply as documented in each repository. The commercial coaching platform remains separate.
 
